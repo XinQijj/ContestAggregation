@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:07:55+00:00",
+ "updated": "2026-12-17T01:18:00+00:00",
  "contests": [
   {
    "id": "1-1",
@@ -190,7 +190,7 @@
     {
      "name": "Hazrat-Ali9/ICPC-Asia-Dhaka-Regional-Contest",
      "url": "https://github.com/Hazrat-Ali9/ICPC-Asia-Dhaka-Regional-Contest",
-     "stars": 86,
+     "stars": 87,
      "desc": "🦁 ICPC 🐯 Asia 🦊 Dhaka 🦫 Regional 🐲 Contest 🐳 is 🐞 a 🐣 repository 🦖 dedicated 🍎 to 🍑 solutions 🍏 analysis 🫑 and 🌰 problem🥭discussions 🍓 from ",
      "updated": "2025-12-31"
     },
@@ -220,7 +220,7 @@
      "url": "https://github.com/icpc-environment/icpc-env",
      "stars": 22,
      "desc": "Scripts to build the contestant environment used by the Southeast USA Regional ICPC",
-     "updated": "2026-11-06"
+     "updated": "2026-12-16"
     },
     {
      "name": "icpcarchive/icpcarchive.github.io",
@@ -279,18 +279,18 @@
      "updated": "2024-05-19"
     },
     {
+     "name": "CTF-Archives/2025-CCB-CISCN-Quals",
+     "url": "https://github.com/CTF-Archives/2025-CCB-CISCN-Quals",
+     "stars": 30,
+     "desc": "第十九届全国大学生信息安全竞赛（创新实践能力赛）暨第三届“长城杯”网数智安全大赛（防护赛）初赛",
+     "updated": "2025-12-28"
+    },
+    {
      "name": "ShenaoW/CISCNThesis",
      "url": "https://github.com/ShenaoW/CISCNThesis",
      "stars": 29,
      "desc": "全国大学生信息安全竞赛作品赛 非官方 LaTex 论文模板 ",
      "updated": "2023-12-05"
-    },
-    {
-     "name": "CTF-Archives/2025-CCB-CISCN-Quals",
-     "url": "https://github.com/CTF-Archives/2025-CCB-CISCN-Quals",
-     "stars": 29,
-     "desc": "第十九届全国大学生信息安全竞赛（创新实践能力赛）暨第三届“长城杯”网数智安全大赛（防护赛）初赛",
-     "updated": "2025-12-28"
     },
     {
      "name": "RManLuo/ciscn2019_final_web4",
@@ -307,11 +307,11 @@
      "updated": "2025-05-17"
     },
     {
-     "name": "ayakacxy/CISCN",
-     "url": "https://github.com/ayakacxy/CISCN",
-     "stars": 15,
-     "desc": "全国大学生信息安全竞赛作品赛报告参考模板(LaTex)",
-     "updated": "2024-10-04"
+     "name": "CTF-Archives/2025-CCB-CISCN-Semis",
+     "url": "https://github.com/CTF-Archives/2025-CCB-CISCN-Semis",
+     "stars": 16,
+     "desc": "第十九届全国大学生信息安全竞赛（创新实践能力赛）暨第三届“长城杯”网数智安全大赛（防护赛） 半决赛",
+     "updated": "2026-03-22"
     }
    ]
   },
@@ -1169,7 +1169,7 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
@@ -1197,14 +1197,14 @@
     {
      "name": "cirosantilli/china-dictatroship-7",
      "url": "https://github.com/cirosantilli/china-dictatroship-7",
-     "stars": 404,
+     "stars": 401,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     },
     {
      "name": "mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
      "url": "https://github.com/mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
-     "stars": 227,
+     "stars": 226,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     }
@@ -1253,7 +1253,7 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     }
@@ -1302,14 +1302,14 @@
     {
      "name": "fighting41love/funNLP",
      "url": "https://github.com/fighting41love/funNLP",
-     "stars": 85070,
+     "stars": 85084,
      "desc": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌",
      "updated": "2024-05-10"
     },
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
@@ -1337,7 +1337,7 @@
     {
      "name": "cirosantilli/china-dictatroship-7",
      "url": "https://github.com/cirosantilli/china-dictatroship-7",
-     "stars": 404,
+     "stars": 401,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     }
@@ -1427,7 +1427,7 @@
     {
      "name": "mozihe/z-localization",
      "url": "https://github.com/mozihe/z-localization",
-     "stars": 150,
+     "stars": 151,
      "desc": "2026年 东北大学T-DT实验室 RoboMaster超级对抗赛 哨兵定位开源",
      "updated": "2026-10-22"
     },
@@ -1763,14 +1763,14 @@
     {
      "name": "fighting41love/funNLP",
      "url": "https://github.com/fighting41love/funNLP",
-     "stars": 85070,
+     "stars": 85084,
      "desc": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌",
      "updated": "2024-05-10"
     },
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
@@ -1798,7 +1798,7 @@
     {
      "name": "cirosantilli/china-dictatroship-7",
      "url": "https://github.com/cirosantilli/china-dictatroship-7",
-     "stars": 404,
+     "stars": 401,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     }
@@ -1847,14 +1847,14 @@
     {
      "name": "fighting41love/funNLP",
      "url": "https://github.com/fighting41love/funNLP",
-     "stars": 85070,
+     "stars": 85084,
      "desc": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌",
      "updated": "2024-05-10"
     },
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
@@ -1882,7 +1882,7 @@
     {
      "name": "cirosantilli/china-dictatroship-7",
      "url": "https://github.com/cirosantilli/china-dictatroship-7",
-     "stars": 404,
+     "stars": 401,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     }
@@ -1931,7 +1931,7 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     }
@@ -1980,14 +1980,14 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/x86-bare-metal-examples",
      "url": "https://github.com/cirosantilli/x86-bare-metal-examples",
-     "stars": 5494,
+     "stars": 5493,
      "desc": "Dozens of minimal operating systems to learn x86 system programming. Tested on Ubuntu 17.10 host in QEMU 2.10 and real hardware. Userland ch",
      "updated": "2022-07-18"
     },
@@ -2008,7 +2008,7 @@
     {
      "name": "cirosantilli/china-dictatroship-7",
      "url": "https://github.com/cirosantilli/china-dictatroship-7",
-     "stars": 404,
+     "stars": 401,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     },
@@ -2064,7 +2064,7 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     }
@@ -2113,7 +2113,7 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
@@ -2134,21 +2134,21 @@
     {
      "name": "cirosantilli/china-dictatroship-7",
      "url": "https://github.com/cirosantilli/china-dictatroship-7",
-     "stars": 404,
+     "stars": 401,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     },
     {
      "name": "mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
      "url": "https://github.com/mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
-     "stars": 227,
+     "stars": 226,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     },
     {
      "name": "panbinibn/OpenPacketFix_",
      "url": "https://github.com/panbinibn/OpenPacketFix_",
-     "stars": 220,
+     "stars": 218,
      "desc": "大陆修宪香港恶法台湾武统朝鲜毁约美中冷战等都是王沪宁愚弄习思想极左命运共同体的大策划中共窃国这半个多世纪所犯下的滔天罪恶，前期是毛泽东策划的，中期6.4前后是邓小平策划的，黄牛数据分析后期是毛的极左追随者三朝罪恶元凶王沪宁策划的。王沪宁高小肆业因文革政治和情报需要保送“学院外语班",
      "updated": "2022-08-12"
     }
@@ -2197,7 +2197,7 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     }
@@ -2533,7 +2533,7 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
@@ -2561,14 +2561,14 @@
     {
      "name": "cirosantilli/china-dictatroship-7",
      "url": "https://github.com/cirosantilli/china-dictatroship-7",
-     "stars": 404,
+     "stars": 401,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     },
     {
      "name": "mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
      "url": "https://github.com/mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
-     "stars": 227,
+     "stars": 226,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     }
@@ -2740,14 +2740,14 @@
     {
      "name": "fighting41love/funNLP",
      "url": "https://github.com/fighting41love/funNLP",
-     "stars": 85070,
+     "stars": 85084,
      "desc": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌",
      "updated": "2024-05-10"
     },
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
@@ -2775,7 +2775,7 @@
     {
      "name": "cirosantilli/china-dictatroship-7",
      "url": "https://github.com/cirosantilli/china-dictatroship-7",
-     "stars": 404,
+     "stars": 401,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     }
@@ -2988,7 +2988,7 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
@@ -3016,14 +3016,14 @@
     {
      "name": "cirosantilli/china-dictatroship-7",
      "url": "https://github.com/cirosantilli/china-dictatroship-7",
-     "stars": 404,
+     "stars": 401,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     },
     {
      "name": "mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
      "url": "https://github.com/mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
-     "stars": 227,
+     "stars": 226,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     }
@@ -3113,14 +3113,14 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/x86-bare-metal-examples",
      "url": "https://github.com/cirosantilli/x86-bare-metal-examples",
-     "stars": 5494,
+     "stars": 5493,
      "desc": "Dozens of minimal operating systems to learn x86 system programming. Tested on Ubuntu 17.10 host in QEMU 2.10 and real hardware. Userland ch",
      "updated": "2022-07-18"
     },
@@ -3141,7 +3141,7 @@
     {
      "name": "cirosantilli/china-dictatroship-7",
      "url": "https://github.com/cirosantilli/china-dictatroship-7",
-     "stars": 404,
+     "stars": 401,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     },
@@ -3563,14 +3563,14 @@
     {
      "name": "fighting41love/funNLP",
      "url": "https://github.com/fighting41love/funNLP",
-     "stars": 85070,
+     "stars": 85084,
      "desc": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌",
      "updated": "2024-05-10"
     },
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
@@ -3598,7 +3598,7 @@
     {
      "name": "cirosantilli/china-dictatroship-7",
      "url": "https://github.com/cirosantilli/china-dictatroship-7",
-     "stars": 404,
+     "stars": 401,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     }
@@ -3731,7 +3731,7 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
@@ -3759,14 +3759,14 @@
     {
      "name": "cirosantilli/china-dictatroship-7",
      "url": "https://github.com/cirosantilli/china-dictatroship-7",
-     "stars": 404,
+     "stars": 401,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     },
     {
      "name": "mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
      "url": "https://github.com/mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
-     "stars": 227,
+     "stars": 226,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     }
@@ -3815,7 +3815,7 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
@@ -3871,7 +3871,7 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
@@ -3899,14 +3899,14 @@
     {
      "name": "cirosantilli/china-dictatroship-7",
      "url": "https://github.com/cirosantilli/china-dictatroship-7",
-     "stars": 404,
+     "stars": 401,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     },
     {
      "name": "mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
      "url": "https://github.com/mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
-     "stars": 227,
+     "stars": 226,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     }
@@ -3955,7 +3955,7 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
@@ -3983,14 +3983,14 @@
     {
      "name": "cirosantilli/china-dictatroship-7",
      "url": "https://github.com/cirosantilli/china-dictatroship-7",
-     "stars": 404,
+     "stars": 401,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     },
     {
      "name": "mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
      "url": "https://github.com/mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
-     "stars": 227,
+     "stars": 226,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     }
@@ -4211,7 +4211,7 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
@@ -4239,14 +4239,14 @@
     {
      "name": "cirosantilli/china-dictatroship-7",
      "url": "https://github.com/cirosantilli/china-dictatroship-7",
-     "stars": 404,
+     "stars": 401,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     },
     {
      "name": "mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
      "url": "https://github.com/mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
-     "stars": 227,
+     "stars": 226,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     }
@@ -4295,14 +4295,14 @@
     {
      "name": "fighting41love/funNLP",
      "url": "https://github.com/fighting41love/funNLP",
-     "stars": 85070,
+     "stars": 85084,
      "desc": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌",
      "updated": "2024-05-10"
     },
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
@@ -4330,7 +4330,7 @@
     {
      "name": "cirosantilli/china-dictatroship-7",
      "url": "https://github.com/cirosantilli/china-dictatroship-7",
-     "stars": 404,
+     "stars": 401,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     }
@@ -4553,14 +4553,14 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/x86-bare-metal-examples",
      "url": "https://github.com/cirosantilli/x86-bare-metal-examples",
-     "stars": 5494,
+     "stars": 5493,
      "desc": "Dozens of minimal operating systems to learn x86 system programming. Tested on Ubuntu 17.10 host in QEMU 2.10 and real hardware. Userland ch",
      "updated": "2022-07-18"
     },
@@ -4581,7 +4581,7 @@
     {
      "name": "cirosantilli/china-dictatroship-7",
      "url": "https://github.com/cirosantilli/china-dictatroship-7",
-     "stars": 404,
+     "stars": 401,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     },
@@ -4637,7 +4637,7 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
@@ -4665,14 +4665,14 @@
     {
      "name": "cirosantilli/china-dictatroship-7",
      "url": "https://github.com/cirosantilli/china-dictatroship-7",
-     "stars": 404,
+     "stars": 401,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     },
     {
      "name": "mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
      "url": "https://github.com/mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
-     "stars": 227,
+     "stars": 226,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     }
@@ -4721,7 +4721,7 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
@@ -4749,14 +4749,14 @@
     {
      "name": "cirosantilli/china-dictatroship-7",
      "url": "https://github.com/cirosantilli/china-dictatroship-7",
-     "stars": 404,
+     "stars": 401,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     },
     {
      "name": "mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
      "url": "https://github.com/mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
-     "stars": 227,
+     "stars": 226,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     }
@@ -4805,7 +4805,7 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
@@ -4833,14 +4833,14 @@
     {
      "name": "cirosantilli/china-dictatroship-7",
      "url": "https://github.com/cirosantilli/china-dictatroship-7",
-     "stars": 404,
+     "stars": 401,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     },
     {
      "name": "mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
      "url": "https://github.com/mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
-     "stars": 227,
+     "stars": 226,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     }
@@ -5076,14 +5076,14 @@
     {
      "name": "fighting41love/funNLP",
      "url": "https://github.com/fighting41love/funNLP",
-     "stars": 85070,
+     "stars": 85084,
      "desc": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌",
      "updated": "2024-05-10"
     },
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
@@ -5111,7 +5111,7 @@
     {
      "name": "cirosantilli/china-dictatroship-7",
      "url": "https://github.com/cirosantilli/china-dictatroship-7",
-     "stars": 404,
+     "stars": 401,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     }
@@ -5283,7 +5283,7 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
@@ -5423,7 +5423,7 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27381,
+     "stars": 27402,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
@@ -5451,14 +5451,14 @@
     {
      "name": "cirosantilli/china-dictatroship-7",
      "url": "https://github.com/cirosantilli/china-dictatroship-7",
-     "stars": 404,
+     "stars": 401,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     },
     {
      "name": "mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
      "url": "https://github.com/mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
-     "stars": 227,
+     "stars": 226,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集",
      "updated": "2026-02-05"
     }
@@ -5665,20 +5665,20 @@
    "state": "open"
   },
   {
+   "name": "Build with AI - PICO Space Program",
+   "url": "https://pico-space-program.devpost.com/",
+   "dates": "Nov 18, 2026 - Feb 01, 2027",
+   "org": "XR Bootcamp",
+   "prize": "$65,000",
+   "online": "Online",
+   "state": "open"
+  },
+  {
    "name": "Arbiter Hacks V1",
    "url": "https://arbiter-hacks-v1.devpost.com/",
    "dates": "Oct 20 - Dec 21, 2026",
    "org": "Arbiter ",
    "prize": "$7,800",
-   "online": "Online",
-   "state": "open"
-  },
-  {
-   "name": "Build with AI - PICO Space Program",
-   "url": "https://pico-space-program.devpost.com/",
-   "dates": "Nov 18, 2026 - Feb 01, 2027",
-   "org": "XR Bootcamp",
-   "prize": "$51,000",
    "online": "Online",
    "state": "open"
   },
@@ -5732,15 +5732,6 @@
    "url": "https://ryzehacks.devpost.com/",
    "dates": "Dec 10 - 18, 2026",
    "org": "ryze",
-   "prize": "$3,260",
-   "online": "Online",
-   "state": "open"
-  },
-  {
-   "name": "Syntax Summit",
-   "url": "https://syntax-summit.devpost.com/",
-   "dates": "Jul 18, 2026 - Jan 14, 2027",
-   "org": "Student Organization",
    "prize": "$0",
    "online": "Online",
    "state": "open"
@@ -5751,6 +5742,15 @@
    "dates": "Dec 14, 2026 - Jan 17, 2027",
    "org": "Syntax Hacks Team",
    "prize": "$9,420",
+   "online": "Online",
+   "state": "open"
+  },
+  {
+   "name": "Syntax Summit",
+   "url": "https://syntax-summit.devpost.com/",
+   "dates": "Jul 18, 2026 - Jan 14, 2027",
+   "org": "Student Organization",
+   "prize": "$0",
    "online": "Online",
    "state": "open"
   },
@@ -5773,20 +5773,20 @@
    "state": "open"
   },
   {
-   "name": "Teens in AI Global Challenge 2027",
-   "url": "https://teens-in-ai.devpost.com/",
-   "dates": "Nov 15, 2026 - Feb 15, 2027",
-   "org": "Teens in AI",
-   "prize": "$0",
-   "online": "Online",
-   "state": "open"
-  },
-  {
    "name": "HackTheFashion Global'26",
    "url": "https://hackthefashion-global-26.devpost.com/",
    "dates": "Dec 08 - 31, 2026",
    "org": "AI SKILLS LAB KIET",
    "prize": "$5,000",
+   "online": "Online",
+   "state": "open"
+  },
+  {
+   "name": "Teens in AI Global Challenge 2027",
+   "url": "https://teens-in-ai.devpost.com/",
+   "dates": "Nov 15, 2026 - Feb 15, 2027",
+   "org": "Teens in AI",
+   "prize": "$0",
    "online": "Online",
    "state": "open"
   }
