@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:09:17+00:00",
+ "updated": "2026-12-23T23:59:14+00:00",
  "contests": [
   {
    "id": "1-1",
@@ -294,6 +294,13 @@
      "updated": "2024-05-19"
     },
     {
+     "name": "CTF-Archives/2024-CCB-CISCN-Quals",
+     "url": "https://github.com/CTF-Archives/2024-CCB-CISCN-Quals",
+     "stars": 29,
+     "desc": "第十八届全国大学生信息安全竞赛（创新实践能力赛）暨第二届“长城杯”铁人三项赛（防护赛）",
+     "updated": "2025-05-17"
+    },
+    {
      "name": "ShenaoW/CISCNThesis",
      "url": "https://github.com/ShenaoW/CISCNThesis",
      "stars": 29,
@@ -306,13 +313,6 @@
      "stars": 28,
      "desc": "全国大学生信息安全竞赛决赛web4，SSTI+TensorFlow模型",
      "updated": "2019-07-26"
-    },
-    {
-     "name": "CTF-Archives/2024-CCB-CISCN-Quals",
-     "url": "https://github.com/CTF-Archives/2024-CCB-CISCN-Quals",
-     "stars": 28,
-     "desc": "第十八届全国大学生信息安全竞赛（创新实践能力赛）暨第二届“长城杯”铁人三项赛（防护赛）",
-     "updated": "2025-05-17"
     },
     {
      "name": "ayakacxy/CISCN",
@@ -1177,28 +1177,28 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/china-dictatorship",
      "url": "https://github.com/cirosantilli/china-dictatorship",
-     "stars": 3416,
+     "stars": 3417,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家",
      "updated": "2026-02-05"
     },
     {
      "name": "gege-circle/.github",
      "url": "https://github.com/gege-circle/.github",
-     "stars": 2172,
+     "stars": 2173,
      "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, m",
      "updated": "2025-10-04"
     },
     {
      "name": "pxvr-official/1",
      "url": "https://github.com/pxvr-official/1",
-     "stars": 593,
+     "stars": 594,
      "desc": "無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃員職業差別 日清コラボ楽曲 musedash非公開 rog案",
      "updated": "2021-03-15"
     },
@@ -1261,7 +1261,7 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     }
@@ -1310,35 +1310,35 @@
     {
      "name": "fighting41love/funNLP",
      "url": "https://github.com/fighting41love/funNLP",
-     "stars": 85196,
+     "stars": 85213,
      "desc": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌",
      "updated": "2024-05-10"
     },
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/china-dictatorship",
      "url": "https://github.com/cirosantilli/china-dictatorship",
-     "stars": 3416,
+     "stars": 3417,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家",
      "updated": "2026-02-05"
     },
     {
      "name": "gege-circle/.github",
      "url": "https://github.com/gege-circle/.github",
-     "stars": 2172,
+     "stars": 2173,
      "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, m",
      "updated": "2025-10-04"
     },
     {
      "name": "pxvr-official/1",
      "url": "https://github.com/pxvr-official/1",
-     "stars": 593,
+     "stars": 594,
      "desc": "無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃員職業差別 日清コラボ楽曲 musedash非公開 rog案",
      "updated": "2021-03-15"
     },
@@ -1771,35 +1771,35 @@
     {
      "name": "fighting41love/funNLP",
      "url": "https://github.com/fighting41love/funNLP",
-     "stars": 85196,
+     "stars": 85213,
      "desc": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌",
      "updated": "2024-05-10"
     },
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/china-dictatorship",
      "url": "https://github.com/cirosantilli/china-dictatorship",
-     "stars": 3416,
+     "stars": 3417,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家",
      "updated": "2026-02-05"
     },
     {
      "name": "gege-circle/.github",
      "url": "https://github.com/gege-circle/.github",
-     "stars": 2172,
+     "stars": 2173,
      "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, m",
      "updated": "2025-10-04"
     },
     {
      "name": "pxvr-official/1",
      "url": "https://github.com/pxvr-official/1",
-     "stars": 593,
+     "stars": 594,
      "desc": "無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃員職業差別 日清コラボ楽曲 musedash非公開 rog案",
      "updated": "2021-03-15"
     },
@@ -1855,35 +1855,35 @@
     {
      "name": "fighting41love/funNLP",
      "url": "https://github.com/fighting41love/funNLP",
-     "stars": 85196,
+     "stars": 85213,
      "desc": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌",
      "updated": "2024-05-10"
     },
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/china-dictatorship",
      "url": "https://github.com/cirosantilli/china-dictatorship",
-     "stars": 3416,
+     "stars": 3417,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家",
      "updated": "2026-02-05"
     },
     {
      "name": "gege-circle/.github",
      "url": "https://github.com/gege-circle/.github",
-     "stars": 2172,
+     "stars": 2173,
      "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, m",
      "updated": "2025-10-04"
     },
     {
      "name": "pxvr-official/1",
      "url": "https://github.com/pxvr-official/1",
-     "stars": 593,
+     "stars": 594,
      "desc": "無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃員職業差別 日清コラボ楽曲 musedash非公開 rog案",
      "updated": "2021-03-15"
     },
@@ -1939,7 +1939,7 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     }
@@ -1988,28 +1988,28 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/x86-bare-metal-examples",
      "url": "https://github.com/cirosantilli/x86-bare-metal-examples",
-     "stars": 5495,
+     "stars": 5497,
      "desc": "Dozens of minimal operating systems to learn x86 system programming. Tested on Ubuntu 17.10 host in QEMU 2.10 and real hardware. Userland ch",
      "updated": "2022-07-18"
     },
     {
      "name": "cirosantilli/china-dictatorship",
      "url": "https://github.com/cirosantilli/china-dictatorship",
-     "stars": 3416,
+     "stars": 3417,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家",
      "updated": "2026-02-05"
     },
     {
      "name": "gege-circle/.github",
      "url": "https://github.com/gege-circle/.github",
-     "stars": 2172,
+     "stars": 2173,
      "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, m",
      "updated": "2025-10-04"
     },
@@ -2072,7 +2072,7 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     }
@@ -2121,21 +2121,21 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/china-dictatorship",
      "url": "https://github.com/cirosantilli/china-dictatorship",
-     "stars": 3416,
+     "stars": 3417,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家",
      "updated": "2026-02-05"
     },
     {
      "name": "gege-circle/.github",
      "url": "https://github.com/gege-circle/.github",
-     "stars": 2172,
+     "stars": 2173,
      "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, m",
      "updated": "2025-10-04"
     },
@@ -2205,7 +2205,7 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     }
@@ -2541,28 +2541,28 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/china-dictatorship",
      "url": "https://github.com/cirosantilli/china-dictatorship",
-     "stars": 3416,
+     "stars": 3417,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家",
      "updated": "2026-02-05"
     },
     {
      "name": "gege-circle/.github",
      "url": "https://github.com/gege-circle/.github",
-     "stars": 2172,
+     "stars": 2173,
      "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, m",
      "updated": "2025-10-04"
     },
     {
      "name": "pxvr-official/1",
      "url": "https://github.com/pxvr-official/1",
-     "stars": 593,
+     "stars": 594,
      "desc": "無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃員職業差別 日清コラボ楽曲 musedash非公開 rog案",
      "updated": "2021-03-15"
     },
@@ -2748,35 +2748,35 @@
     {
      "name": "fighting41love/funNLP",
      "url": "https://github.com/fighting41love/funNLP",
-     "stars": 85196,
+     "stars": 85213,
      "desc": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌",
      "updated": "2024-05-10"
     },
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/china-dictatorship",
      "url": "https://github.com/cirosantilli/china-dictatorship",
-     "stars": 3416,
+     "stars": 3417,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家",
      "updated": "2026-02-05"
     },
     {
      "name": "gege-circle/.github",
      "url": "https://github.com/gege-circle/.github",
-     "stars": 2172,
+     "stars": 2173,
      "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, m",
      "updated": "2025-10-04"
     },
     {
      "name": "pxvr-official/1",
      "url": "https://github.com/pxvr-official/1",
-     "stars": 593,
+     "stars": 594,
      "desc": "無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃員職業差別 日清コラボ楽曲 musedash非公開 rog案",
      "updated": "2021-03-15"
     },
@@ -2996,28 +2996,28 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/china-dictatorship",
      "url": "https://github.com/cirosantilli/china-dictatorship",
-     "stars": 3416,
+     "stars": 3417,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家",
      "updated": "2026-02-05"
     },
     {
      "name": "gege-circle/.github",
      "url": "https://github.com/gege-circle/.github",
-     "stars": 2172,
+     "stars": 2173,
      "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, m",
      "updated": "2025-10-04"
     },
     {
      "name": "pxvr-official/1",
      "url": "https://github.com/pxvr-official/1",
-     "stars": 593,
+     "stars": 594,
      "desc": "無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃員職業差別 日清コラボ楽曲 musedash非公開 rog案",
      "updated": "2021-03-15"
     },
@@ -3121,28 +3121,28 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/x86-bare-metal-examples",
      "url": "https://github.com/cirosantilli/x86-bare-metal-examples",
-     "stars": 5495,
+     "stars": 5497,
      "desc": "Dozens of minimal operating systems to learn x86 system programming. Tested on Ubuntu 17.10 host in QEMU 2.10 and real hardware. Userland ch",
      "updated": "2022-07-18"
     },
     {
      "name": "cirosantilli/china-dictatorship",
      "url": "https://github.com/cirosantilli/china-dictatorship",
-     "stars": 3416,
+     "stars": 3417,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家",
      "updated": "2026-02-05"
     },
     {
      "name": "gege-circle/.github",
      "url": "https://github.com/gege-circle/.github",
-     "stars": 2172,
+     "stars": 2173,
      "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, m",
      "updated": "2025-10-04"
     },
@@ -3414,21 +3414,21 @@
      "url": "https://github.com/charlie1552818/yau-probstat-studio",
      "stars": 0,
      "desc": "丘成桐大学生数学竞赛·概率与统计方向（许宝騄奖）备考工作台",
-     "updated": "2026-12-21"
-    },
-    {
-     "name": "charlie1552818/yau-analysis-studio",
-     "url": "https://github.com/charlie1552818/yau-analysis-studio",
-     "stars": 0,
-     "desc": "丘成桐大学生数学竞赛·分析与微分方程方向（华罗庚奖）备考工作台",
-     "updated": "2026-12-21"
+     "updated": "2026-12-23"
     },
     {
      "name": "charlie1552818/yau-applied-studio",
      "url": "https://github.com/charlie1552818/yau-applied-studio",
      "stars": 0,
      "desc": "丘成桐大学生数学竞赛·应用与计算数学方向（林家翘奖）备考工作台",
-     "updated": "2026-12-21"
+     "updated": "2026-12-23"
+    },
+    {
+     "name": "charlie1552818/yau-analysis-studio",
+     "url": "https://github.com/charlie1552818/yau-analysis-studio",
+     "stars": 0,
+     "desc": "丘成桐大学生数学竞赛·分析与微分方程方向（华罗庚奖）备考工作台",
+     "updated": "2026-12-23"
     }
    ]
   },
@@ -3593,35 +3593,35 @@
     {
      "name": "fighting41love/funNLP",
      "url": "https://github.com/fighting41love/funNLP",
-     "stars": 85196,
+     "stars": 85213,
      "desc": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌",
      "updated": "2024-05-10"
     },
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/china-dictatorship",
      "url": "https://github.com/cirosantilli/china-dictatorship",
-     "stars": 3416,
+     "stars": 3417,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家",
      "updated": "2026-02-05"
     },
     {
      "name": "gege-circle/.github",
      "url": "https://github.com/gege-circle/.github",
-     "stars": 2172,
+     "stars": 2173,
      "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, m",
      "updated": "2025-10-04"
     },
     {
      "name": "pxvr-official/1",
      "url": "https://github.com/pxvr-official/1",
-     "stars": 593,
+     "stars": 594,
      "desc": "無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃員職業差別 日清コラボ楽曲 musedash非公開 rog案",
      "updated": "2021-03-15"
     },
@@ -3761,28 +3761,28 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/china-dictatorship",
      "url": "https://github.com/cirosantilli/china-dictatorship",
-     "stars": 3416,
+     "stars": 3417,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家",
      "updated": "2026-02-05"
     },
     {
      "name": "gege-circle/.github",
      "url": "https://github.com/gege-circle/.github",
-     "stars": 2172,
+     "stars": 2173,
      "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, m",
      "updated": "2025-10-04"
     },
     {
      "name": "pxvr-official/1",
      "url": "https://github.com/pxvr-official/1",
-     "stars": 593,
+     "stars": 594,
      "desc": "無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃員職業差別 日清コラボ楽曲 musedash非公開 rog案",
      "updated": "2021-03-15"
     },
@@ -3845,14 +3845,14 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "pxvr-official/1",
      "url": "https://github.com/pxvr-official/1",
-     "stars": 593,
+     "stars": 594,
      "desc": "無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃員職業差別 日清コラボ楽曲 musedash非公開 rog案",
      "updated": "2021-03-15"
     }
@@ -3901,28 +3901,28 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/china-dictatorship",
      "url": "https://github.com/cirosantilli/china-dictatorship",
-     "stars": 3416,
+     "stars": 3417,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家",
      "updated": "2026-02-05"
     },
     {
      "name": "gege-circle/.github",
      "url": "https://github.com/gege-circle/.github",
-     "stars": 2172,
+     "stars": 2173,
      "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, m",
      "updated": "2025-10-04"
     },
     {
      "name": "pxvr-official/1",
      "url": "https://github.com/pxvr-official/1",
-     "stars": 593,
+     "stars": 594,
      "desc": "無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃員職業差別 日清コラボ楽曲 musedash非公開 rog案",
      "updated": "2021-03-15"
     },
@@ -3985,28 +3985,28 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/china-dictatorship",
      "url": "https://github.com/cirosantilli/china-dictatorship",
-     "stars": 3416,
+     "stars": 3417,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家",
      "updated": "2026-02-05"
     },
     {
      "name": "gege-circle/.github",
      "url": "https://github.com/gege-circle/.github",
-     "stars": 2172,
+     "stars": 2173,
      "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, m",
      "updated": "2025-10-04"
     },
     {
      "name": "pxvr-official/1",
      "url": "https://github.com/pxvr-official/1",
-     "stars": 593,
+     "stars": 594,
      "desc": "無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃員職業差別 日清コラボ楽曲 musedash非公開 rog案",
      "updated": "2021-03-15"
     },
@@ -4241,28 +4241,28 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/china-dictatorship",
      "url": "https://github.com/cirosantilli/china-dictatorship",
-     "stars": 3416,
+     "stars": 3417,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家",
      "updated": "2026-02-05"
     },
     {
      "name": "gege-circle/.github",
      "url": "https://github.com/gege-circle/.github",
-     "stars": 2172,
+     "stars": 2173,
      "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, m",
      "updated": "2025-10-04"
     },
     {
      "name": "pxvr-official/1",
      "url": "https://github.com/pxvr-official/1",
-     "stars": 593,
+     "stars": 594,
      "desc": "無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃員職業差別 日清コラボ楽曲 musedash非公開 rog案",
      "updated": "2021-03-15"
     },
@@ -4325,35 +4325,35 @@
     {
      "name": "fighting41love/funNLP",
      "url": "https://github.com/fighting41love/funNLP",
-     "stars": 85196,
+     "stars": 85213,
      "desc": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌",
      "updated": "2024-05-10"
     },
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/china-dictatorship",
      "url": "https://github.com/cirosantilli/china-dictatorship",
-     "stars": 3416,
+     "stars": 3417,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家",
      "updated": "2026-02-05"
     },
     {
      "name": "gege-circle/.github",
      "url": "https://github.com/gege-circle/.github",
-     "stars": 2172,
+     "stars": 2173,
      "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, m",
      "updated": "2025-10-04"
     },
     {
      "name": "pxvr-official/1",
      "url": "https://github.com/pxvr-official/1",
-     "stars": 593,
+     "stars": 594,
      "desc": "無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃員職業差別 日清コラボ楽曲 musedash非公開 rog案",
      "updated": "2021-03-15"
     },
@@ -4583,28 +4583,28 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/x86-bare-metal-examples",
      "url": "https://github.com/cirosantilli/x86-bare-metal-examples",
-     "stars": 5495,
+     "stars": 5497,
      "desc": "Dozens of minimal operating systems to learn x86 system programming. Tested on Ubuntu 17.10 host in QEMU 2.10 and real hardware. Userland ch",
      "updated": "2022-07-18"
     },
     {
      "name": "cirosantilli/china-dictatorship",
      "url": "https://github.com/cirosantilli/china-dictatorship",
-     "stars": 3416,
+     "stars": 3417,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家",
      "updated": "2026-02-05"
     },
     {
      "name": "pxvr-official/1",
      "url": "https://github.com/pxvr-official/1",
-     "stars": 593,
+     "stars": 594,
      "desc": "無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃員職業差別 日清コラボ楽曲 musedash非公開 rog案",
      "updated": "2021-03-15"
     },
@@ -4667,28 +4667,28 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/china-dictatorship",
      "url": "https://github.com/cirosantilli/china-dictatorship",
-     "stars": 3416,
+     "stars": 3417,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家",
      "updated": "2026-02-05"
     },
     {
      "name": "gege-circle/.github",
      "url": "https://github.com/gege-circle/.github",
-     "stars": 2172,
+     "stars": 2173,
      "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, m",
      "updated": "2025-10-04"
     },
     {
      "name": "pxvr-official/1",
      "url": "https://github.com/pxvr-official/1",
-     "stars": 593,
+     "stars": 594,
      "desc": "無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃員職業差別 日清コラボ楽曲 musedash非公開 rog案",
      "updated": "2021-03-15"
     },
@@ -4751,28 +4751,28 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/china-dictatorship",
      "url": "https://github.com/cirosantilli/china-dictatorship",
-     "stars": 3416,
+     "stars": 3417,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家",
      "updated": "2026-02-05"
     },
     {
      "name": "gege-circle/.github",
      "url": "https://github.com/gege-circle/.github",
-     "stars": 2172,
+     "stars": 2173,
      "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, m",
      "updated": "2025-10-04"
     },
     {
      "name": "pxvr-official/1",
      "url": "https://github.com/pxvr-official/1",
-     "stars": 593,
+     "stars": 594,
      "desc": "無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃員職業差別 日清コラボ楽曲 musedash非公開 rog案",
      "updated": "2021-03-15"
     },
@@ -4835,28 +4835,28 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/china-dictatorship",
      "url": "https://github.com/cirosantilli/china-dictatorship",
-     "stars": 3416,
+     "stars": 3417,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家",
      "updated": "2026-02-05"
     },
     {
      "name": "gege-circle/.github",
      "url": "https://github.com/gege-circle/.github",
-     "stars": 2172,
+     "stars": 2173,
      "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, m",
      "updated": "2025-10-04"
     },
     {
      "name": "pxvr-official/1",
      "url": "https://github.com/pxvr-official/1",
-     "stars": 593,
+     "stars": 594,
      "desc": "無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃員職業差別 日清コラボ楽曲 musedash非公開 rog案",
      "updated": "2021-03-15"
     },
@@ -5065,8 +5065,8 @@
      "name": "7w0nder5/017-diegrid",
      "url": "https://github.com/7w0nder5/017-diegrid",
      "stars": 0,
-     "desc": "DieGrid · 多芯粒封装供电与电热耦合实验台 | Chiplet PDN, thermal sensing and RTL protection with an offline bilingual lab",
-     "updated": "2026-12-22"
+     "desc": "017 · DieGrid | 多芯粒封装供电与电热耦合。比较瞬态压降、温度反演和 RTL 保护策略。Chiplet power integrity lab.",
+     "updated": "2026-12-23"
     }
    ]
   },
@@ -5113,35 +5113,35 @@
     {
      "name": "fighting41love/funNLP",
      "url": "https://github.com/fighting41love/funNLP",
-     "stars": 85196,
+     "stars": 85213,
      "desc": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌",
      "updated": "2024-05-10"
     },
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/china-dictatorship",
      "url": "https://github.com/cirosantilli/china-dictatorship",
-     "stars": 3416,
+     "stars": 3417,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家",
      "updated": "2026-02-05"
     },
     {
      "name": "gege-circle/.github",
      "url": "https://github.com/gege-circle/.github",
-     "stars": 2172,
+     "stars": 2173,
      "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, m",
      "updated": "2025-10-04"
     },
     {
      "name": "pxvr-official/1",
      "url": "https://github.com/pxvr-official/1",
-     "stars": 593,
+     "stars": 594,
      "desc": "無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃員職業差別 日清コラボ楽曲 musedash非公開 rog案",
      "updated": "2021-03-15"
     },
@@ -5320,14 +5320,14 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "pxvr-official/1",
      "url": "https://github.com/pxvr-official/1",
-     "stars": 593,
+     "stars": 594,
      "desc": "無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃員職業差別 日清コラボ楽曲 musedash非公開 rog案",
      "updated": "2021-03-15"
     }
@@ -5460,28 +5460,28 @@
     {
      "name": "Dujltqzv/Some-Many-Books",
      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-     "stars": 27687,
+     "stars": 27763,
      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
      "updated": "2026-06-18"
     },
     {
      "name": "cirosantilli/china-dictatorship",
      "url": "https://github.com/cirosantilli/china-dictatorship",
-     "stars": 3416,
+     "stars": 3417,
      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家",
      "updated": "2026-02-05"
     },
     {
      "name": "gege-circle/.github",
      "url": "https://github.com/gege-circle/.github",
-     "stars": 2172,
+     "stars": 2173,
      "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, m",
      "updated": "2025-10-04"
     },
     {
      "name": "pxvr-official/1",
      "url": "https://github.com/pxvr-official/1",
-     "stars": 593,
+     "stars": 594,
      "desc": "無許諾配信 企業理念剽窃 動物の森収益化 大神ミオ権利者削除 戌神権利侵害発言 常闇トワ炎上 夜空メルストーカー被害 建築王サポーター放置 赤十字マーク 魔乃アロエ卒業 一つの中國支持声明 大空昴3Dライブ 無限延期清掃員職業差別 日清コラボ楽曲 musedash非公開 rog案",
      "updated": "2021-03-15"
     },
@@ -5792,15 +5792,6 @@
    "state": "open"
   },
   {
-   "name": "Syntax Summit",
-   "url": "https://syntax-summit.devpost.com/",
-   "dates": "Jul 18, 2026 - Jan 14, 2027",
-   "org": "Student Organization",
-   "prize": "$0",
-   "online": "Online",
-   "state": "open"
-  },
-  {
    "name": "Teens in AI Global Challenge 2027",
    "url": "https://teens-in-ai.devpost.com/",
    "dates": "Nov 15, 2026 - Feb 15, 2027",
@@ -5810,10 +5801,10 @@
    "state": "open"
   },
   {
-   "name": "InnovArt 2027: Art and Technology Hack Day",
-   "url": "https://innovart2027.devpost.com/",
-   "dates": "Aug 23, 2026 - Jan 02, 2027",
-   "org": "Binnovative",
+   "name": "Syntax Summit",
+   "url": "https://syntax-summit.devpost.com/",
+   "dates": "Jul 18, 2026 - Jan 14, 2027",
+   "org": "Student Organization",
    "prize": "$0",
    "online": "Online",
    "state": "open"
@@ -5824,6 +5815,15 @@
    "dates": "Nov 18, 2026 - Jan 20, 2027",
    "org": "Amazon",
    "prize": "$40,000",
+   "online": "Online",
+   "state": "open"
+  },
+  {
+   "name": "InnovArt 2027: Art and Technology Hack Day",
+   "url": "https://innovart2027.devpost.com/",
+   "dates": "Aug 23, 2026 - Jan 02, 2027",
+   "org": "Binnovative",
+   "prize": "$0",
    "online": "Online",
    "state": "open"
   }
